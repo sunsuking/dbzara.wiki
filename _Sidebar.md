@@ -1,1 +1,1 @@
-gdsfg
+회의록 [10월 20일] (https://naver.com)
